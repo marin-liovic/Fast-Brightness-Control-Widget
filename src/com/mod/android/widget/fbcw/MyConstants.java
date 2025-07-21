@@ -35,7 +35,7 @@ public class MyConstants {
 	 * Minimum brightness level that can be set is 7% and this is the offset from the seekbars
 	 * minimum value of 0.
 	 */
-	public static final Integer OFFSET = 7;	
+	public static final Integer OFFSET = 1;	
 	public static final Integer SEEKBAR_MAX = 100-OFFSET;
 	
 	public static final String APPLICATION_STATE = "applicationState";
