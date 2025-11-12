@@ -24,10 +24,10 @@ public class MyConstants {
 	static {
 		Map<Integer, Integer> map = new HashMap<Integer, Integer>();
 		map.put(BUTTON1, 100);
-		map.put(BUTTON2, 80);
-		map.put(BUTTON3, 50);
-		map.put(BUTTON4, 30);
-		map.put(BUTTON5, 10);
+		map.put(BUTTON2, 50);
+		map.put(BUTTON3, 15);
+		map.put(BUTTON4, 7);
+		map.put(BUTTON5, 1);
 		DEFAULT_BRIGHTNESS_LEVELS = Collections.unmodifiableMap(map);
 	}
 	
@@ -35,7 +35,7 @@ public class MyConstants {
 	 * Minimum brightness level that can be set is 7% and this is the offset from the seekbars
 	 * minimum value of 0.
 	 */
-	public static final Integer OFFSET = 7;	
+	public static final Integer OFFSET = 1;	
 	public static final Integer SEEKBAR_MAX = 100-OFFSET;
 	
 	public static final String APPLICATION_STATE = "applicationState";
