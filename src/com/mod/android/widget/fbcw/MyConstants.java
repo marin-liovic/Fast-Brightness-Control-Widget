@@ -24,10 +24,10 @@ public class MyConstants {
 	static {
 		Map<Integer, Integer> map = new HashMap<Integer, Integer>();
 		map.put(BUTTON1, 100);
-		map.put(BUTTON2, 80);
-		map.put(BUTTON3, 50);
-		map.put(BUTTON4, 30);
-		map.put(BUTTON5, 10);
+		map.put(BUTTON2, 50);
+		map.put(BUTTON3, 15);
+		map.put(BUTTON4, 7);
+		map.put(BUTTON5, 1);
 		DEFAULT_BRIGHTNESS_LEVELS = Collections.unmodifiableMap(map);
 	}
 	
